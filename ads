@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "app_id": "ru.chat.maxm6.calls.makc",
+  "app_id": "ru.maks.chatcalls.simulator",
   "revision": 3,
   "ads_enabled": true,
   "test_mode": false,
